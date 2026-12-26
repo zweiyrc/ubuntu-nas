@@ -1,0 +1,16 @@
+# Personal NAS data
+media/
+backups/
+secrets/
+
+# Credentials
+.env
+.env.*
+*.key
+*.pem
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
